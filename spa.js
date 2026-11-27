@@ -1,5 +1,5 @@
-import { h, render } from 'https://unpkg.com/preact@latest?module';
-import { useState, useEffect, useLayoutEffect, useRef } from 'https://unpkg.com/preact@latest/hooks/dist/hooks.module.js?module';
+import { h, render } from 'preact';
+import { useState, useEffect, useLayoutEffect, useRef } from 'preact/hooks';
 
 const LIST_HASH_VALUES = 'selectedSensors'
 const serializeHash = (contents) => {
